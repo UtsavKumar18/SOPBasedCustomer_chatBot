@@ -1,0 +1,62 @@
+{
+  "business": "Bloom Aesthetics Clinic",
+  "hours": "Monday to Saturday, 9 AM to 7 PM",
+  "closed_on": "Sunday",
+  "services": [
+    {
+      "name": "Botox",
+      "price_from": 200,
+      "currency": "GBP",
+      "notes": "Prices vary based on areas treated"
+    },
+    {
+      "name": "Dermal Fillers",
+      "price_from": 250,
+      "currency": "GBP",
+      "notes": "Prices vary based on type and volume"
+    },
+    {
+      "name": "Consultation",
+      "price_from": 0,
+      "currency": "GBP",
+      "notes": "Free of charge, no obligation"
+    }
+  ],
+  "booking": {
+    "channels": ["WhatsApp", "Website"],
+    "cancellation_policy": "24 hours notice required for cancellations",
+    "rescheduling": "Contact us via WhatsApp or website to reschedule"
+  },
+  "escalation_triggers": [
+    "complaint or dissatisfaction",
+    "medical question or health concern",
+    "pricing negotiation or discount request",
+    "more than 2 questions the AI cannot answer from SOP"
+  ],
+  "contact": {
+    "whatsapp": "Available during business hours",
+    "website": "Booking available 24/7 online"
+  },
+  "faq": [
+    {
+      "question": "Do you offer free consultations?",
+      "answer": "Yes, consultations at Bloom Aesthetics Clinic are completely free with no obligation."
+    },
+    {
+      "question": "How do I book an appointment?",
+      "answer": "You can book via WhatsApp or our website. Online booking is available 24/7."
+    },
+    {
+      "question": "What is your cancellation policy?",
+      "answer": "We require at least 24 hours notice for any cancellations."
+    },
+    {
+      "question": "What are your opening hours?",
+      "answer": "We are open Monday to Saturday, 9 AM to 7 PM. We are closed on Sundays."
+    },
+    {
+      "question": "What services do you offer?",
+      "answer": "We offer Botox (from £200), Dermal Fillers (from £250), and free consultations."
+    }
+  ]
+}
